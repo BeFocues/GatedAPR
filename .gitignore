@@ -1,0 +1,39 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Backup & temporary files
+*.bak
+*.bak*
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Credentials & local secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Large third-party benchmark shards, model weights, and archives
+inputs/lcb_shards_cache/
+outputs/backups/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.tar.gz
+*.zip
