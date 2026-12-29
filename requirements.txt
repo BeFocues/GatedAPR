@@ -1,0 +1,9 @@
+# Core inference and evaluation dependencies for GatedAPR
+torch>=2.1.0
+transformers==4.57.1
+accelerate>=0.30.0
+datasets>=2.18.0
+numpy>=1.24.0
+scipy>=1.11.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
