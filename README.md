@@ -1,4 +1,4 @@
-# GatedAPR: Public-Gated Mode Switching and Zero-Oracle Complexity Verification for LLM Code Repair
+# GatedAPR: Public-Gated Mode Switching and Zero-Oracle Performance Validation for LLM Code Repair
 
 This repository is the official companion repository for **GatedAPR**, a two-stage black-box framework for repairing externally generated failing code drafts and verifying asymptotic performance under sparse public tests without hidden test oracles.
 
